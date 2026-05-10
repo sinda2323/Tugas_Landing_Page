@@ -1,0 +1,256 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #7A5C61;
+    scroll-behavior: smooth;
+    background: #FFF9FA; /* Warna background utama */
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.hero {
+    position: relative;
+    height: 100vh;
+    background:
+    linear-gradient(rgba(255, 192, 203, 0.25), rgba(255, 192, 203, 0.25)),
+    url('../images/bg-cake.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content {
+    background: rgba(255, 255, 255, 0.35);
+    padding: 60px 40px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    color: #7A5C61;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 8vw, 80px);
+    margin: 10px 0;
+    font-style: italic;
+    color: #B76E79;
+}
+
+.subtitle {
+    font-size: 14px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    opacity: 0.9;
+}
+
+.btn-secondary {
+    background: #FFD6E0; 
+    color: #7A5C61;
+    padding: 15px 40px;
+    border: 2px solid #FFD6E0;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.4s ease;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.btn-secondary:hover {
+    background: #FFD6E0;
+    color: #7A5C61;
+    box-shadow: 0 10px 20px rgba(255, 214, 224, 0.3);
+}
+
+.about {
+    padding: 100px 0;
+    text-align: center;
+    background: #FFF5F7;
+}
+
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #C08081;
+}
+
+.menu {
+    background: #FFEFF3;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.category-tag {
+    color: #D48C9B;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 50px;
+    color: #B76E79;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(255, 182, 193, 0.15);
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(255, 182, 193, 0.25);
+}
+
+.card-img {
+    height: 250px;
+    overflow: hidden;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s;
+    display: block;
+    margin: auto;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card-body h3 {
+    font-family: 'Playfair Display', serif;
+    margin: 0;
+    font-size: 22px;
+    color: #7A5C61;
+}
+
+.price {
+    color: #D48C9B;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.booking {
+    padding: 80px 20px;
+    background: #FFF8F9;
+}
+
+.booking-container {
+    max-width: 900px;
+    margin: auto;
+    background: #d36878;
+    color: white;
+    padding: 50px;
+    border-radius: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.booking-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.booking-form {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.booking-form input,
+.booking-form textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+}
+
+.booking-form input::placeholder,
+.booking-form textarea::placeholder {
+    color: rgba(255,255,255,0.8);
+}
+
+.booking-form button {
+    padding: 15px;
+    background: white;
+    border: none;
+    color: #C08081;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.booking-form button:hover {
+    transform: scale(1.02);
+    background: #FFE3EA;
+}
+
+.footer {
+    background: #FFEFF3;
+    color: #7A5C61;
+    padding: 70px 0 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+    color: #B76E79;
+    margin-bottom: 20px;
+}
+
+.social a {
+    display: block;
+    color: #7A5C61;
+    text-decoration: none;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    color: #D48C9B;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #FFD6E0;
+    font-size: 13px;
+}
